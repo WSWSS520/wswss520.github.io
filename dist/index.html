@@ -97,8 +97,7 @@
 
         <article class="featured-project reveal">
           <div class="featured-video">
-            <video controls preload="metadata" poster="./assets/camellia-homecoming-poster.jpg" aria-label="播放 AI 真人剧《茶花开了，该回家了》">
-              <source src="./assets/camellia-homecoming-web.mp4" type="video/mp4" />
+            <video controls preload="metadata" poster="./assets/camellia-homecoming-poster.jpg" data-hls-src="./assets/camellia-hls/index.m3u8" aria-label="播放 AI 真人剧《茶花开了，该回家了》">
               你的浏览器暂不支持视频播放。
             </video>
             <span class="featured-badge">AI 真人剧 · 03:09</span>
@@ -208,6 +207,7 @@
     <span>AIGC 生成 · 视觉创意 · 动态影像</span>
   </dialog>
 
+  <script src="./assets/hls.min.js"></script>
   <script src="./script.js"></script>
 </body>
 </html>

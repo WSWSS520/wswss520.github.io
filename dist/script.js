@@ -6,6 +6,20 @@ const cards=[...document.querySelectorAll('[data-category]')];
 const dialog=document.querySelector('[data-dialog]');
 const dialogTitle=document.querySelector('[data-dialog-title]');
 
+const hlsVideo=document.querySelector('[data-hls-src]');
+if(hlsVideo){
+  const source=hlsVideo.dataset.hlsSrc;
+  if(hlsVideo.canPlayType('application/vnd.apple.mpegurl')){
+    hlsVideo.src=source;
+  }else if(window.Hls&&Hls.isSupported()){
+    const hls=new Hls({enableWorker:true,startLevel:-1});
+    hls.loadSource(source);
+    hls.attachMedia(hlsVideo);
+  }else{
+    hlsVideo.insertAdjacentHTML('afterend','<p class="video-fallback">当前浏览器无法播放此视频，请尝试使用最新版浏览器。</p>');
+  }
+}
+
 const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>36);
 onScroll();
 window.addEventListener('scroll',onScroll,{passive:true});
