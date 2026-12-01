@@ -33,7 +33,27 @@ menu.addEventListener('click',()=>{
 nav.addEventListener('click',()=>{
   nav.classList.remove('open');
   menu.setAttribute('aria-expanded','false');
+  menu.setAttribute('aria-label','打开导航');
   document.body.classList.remove('menu-open');
+});
+
+window.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&nav.classList.contains('open')){
+    nav.classList.remove('open');
+    menu.setAttribute('aria-expanded','false');
+    menu.setAttribute('aria-label','打开导航');
+    document.body.classList.remove('menu-open');
+    menu.focus();
+  }
+});
+
+window.addEventListener('resize',()=>{
+  if(window.innerWidth>900&&nav.classList.contains('open')){
+    nav.classList.remove('open');
+    menu.setAttribute('aria-expanded','false');
+    menu.setAttribute('aria-label','打开导航');
+    document.body.classList.remove('menu-open');
+  }
 });
 
 filters.forEach(button=>button.addEventListener('click',()=>{
