@@ -3,3 +3,44 @@
 @media(max-width:600px){.site-header{padding:0 20px}.brand-mark{width:30px;height:30px}.brand{font-size:12px}.hero-foot{left:20px;right:20px}.hero-foot p{display:none}.hero-copy{padding-left:20px;padding-right:20px}.hero-intro{font-size:15px}.section-shell{width:calc(100% - 40px)}.section{padding:88px 0}.about-grid{gap:50px}.portrait{height:470px}.stats{gap:14px}.stats strong{font-size:29px}.filter-row{gap:22px;overflow:auto}.filter{white-space:nowrap}.project-art,.project-card:nth-child(even) .project-art{height:105vw;max-height:520px}.project-overlay{padding:18px}.project-overlay b{width:60px;height:60px}.project-meta h3{font-size:21px}.service{padding:28px 23px}.manifesto{height:540px}.manifesto:before{width:280px;height:420px}blockquote{font-size:34px}.contact-grid{gap:38px}footer{align-items:flex-start;flex-direction:column}.year{white-space:normal}.hero h1{font-size:58px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.marquee{animation:none}.project-art,.solid-button{transition:none}}
 @media(max-width:900px){button.menu-button{display:block!important;color:#eeeae0;position:relative;z-index:2}}
+
+/* 王薇寒个人品牌：高对比未来科技视觉 */
+:root{--ink:#030508;--panel:#070b11;--panel-2:#0b1019;--paper:#f3f7ff;--muted:#8b98aa;--gold:#50f6ff;--line:rgba(80,246,255,.16)}
+body{background:var(--ink)}
+.grain{opacity:.075;mix-blend-mode:screen}
+.site-header{border-color:rgba(80,246,255,.18)}
+.site-header.scrolled{background:rgba(3,5,8,.9)}
+.brand-mark{border-color:#50f6ff;color:#50f6ff;box-shadow:0 0 24px rgba(80,246,255,.3)}
+.hero-art{background:radial-gradient(circle at 72% 38%,rgba(103,66,255,.34),transparent 20%),radial-gradient(circle at 70% 42%,rgba(80,246,255,.2),transparent 32%),linear-gradient(125deg,#020407 0%,#07121b 48%,#090318 100%)}
+.hero-art:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(80,246,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(80,246,255,.06) 1px,transparent 1px);background-size:48px 48px;transform:perspective(650px) rotateX(60deg) scale(1.6) translateY(29%);transform-origin:center bottom;mask-image:linear-gradient(to top,#000,transparent 72%)}
+.orb-one{border-color:rgba(80,246,255,.44);box-shadow:0 0 100px rgba(108,69,255,.16),inset 0 0 100px rgba(80,246,255,.09)}
+.orb-one:before,.orb-one:after{border-color:rgba(80,246,255,.22)}
+.orb-one:after{background:radial-gradient(circle at 42% 38%,#f0fdff 0 1%,#50f6ff 3%,#5c2fff 17%,#07101c 48%,#010205 74%);box-shadow:0 0 100px rgba(80,246,255,.4)}
+.orb-two{background:radial-gradient(circle at 45% 38%,rgba(204,64,255,.4),rgba(28,19,78,.12) 48%,transparent 71%)}
+.horizon{background:linear-gradient(90deg,transparent,#50f6ff,transparent);box-shadow:0 0 20px rgba(80,246,255,.7)}
+.frame{border-color:rgba(185,69,255,.28)}
+.hero h1{font-family:var(--sans);font-weight:600;letter-spacing:-.045em;text-transform:uppercase;font-size:clamp(62px,8vw,128px);line-height:.92}
+.hero h1 span{font-size:.55em;letter-spacing:.09em;background:linear-gradient(90deg,#50f6ff,#ae45ff 75%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 45px rgba(80,246,255,.12)}
+.solid-button{background:#50f6ff;box-shadow:0 0 30px rgba(80,246,255,.22)}
+.solid-button:hover{background:#b545ff;color:#fff;box-shadow:0 0 34px rgba(181,69,255,.35)}
+.portrait{background:linear-gradient(145deg,#07131c,#080611 52%,#17103a);border:1px solid rgba(80,246,255,.24)}
+.portrait:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 5px,rgba(80,246,255,.035) 6px);z-index:3;pointer-events:none}
+.portrait-glow{background:#6f3cff;opacity:.3}
+.portrait-silhouette{background:linear-gradient(105deg,#091019,#1b6070 48%,#070a10);box-shadow:-45px -28px 0 -22px rgba(181,69,255,.4)}
+.portrait-placeholder{position:absolute;z-index:4;left:50%;top:42%;transform:translate(-50%,-50%);text-align:center;color:#50f6ff;text-shadow:0 0 15px rgba(80,246,255,.65);letter-spacing:.15em;white-space:nowrap}
+.portrait-placeholder span,.portrait-placeholder b{display:block}.portrait-placeholder span{font-size:12px;margin-bottom:10px}.portrait-placeholder b{font-size:15px;font-weight:500}
+.about-copy h2 strong,.contact h2 strong{background:linear-gradient(90deg,#50f6ff,#b545ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.work{background:#060a10}
+.project-art{filter:saturate(.9) contrast(1.1)}
+.project-card button:after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;border:1px solid transparent;transition:border-color .25s,box-shadow .25s}
+.project-card button:hover:after{border-color:rgba(80,246,255,.55);box-shadow:inset 0 0 45px rgba(80,246,255,.1)}
+.project-overlay b{border-radius:0;border-color:rgba(80,246,255,.55);color:#50f6ff}
+.project-card button:hover .project-overlay b{background:#50f6ff;color:#030508}
+.service:hover{background:#0a101a;box-shadow:inset 0 2px #50f6ff}
+.manifesto{background:radial-gradient(circle at 60% 46%,rgba(80,246,255,.15),transparent 19%),radial-gradient(circle at 42% 55%,rgba(181,69,255,.16),transparent 25%),#030508}
+.manifesto:before{border-color:rgba(80,246,255,.38);box-shadow:0 0 60px rgba(80,246,255,.08)}
+.manifesto:after{border-color:rgba(181,69,255,.28)}
+.contact{background:linear-gradient(118deg,#50f6ff 0%,#8b78ff 48%,#c246ff 100%);color:#02050a}
+.contact .section-tag{color:#11172a}.contact .solid-button{background:#02050a;color:#fff;box-shadow:0 0 30px rgba(3,5,8,.25)}
+.project-dialog{background:#060a10;border-color:rgba(80,246,255,.5);box-shadow:0 0 80px rgba(80,246,255,.12)}
+@media(max-width:600px){.hero h1{font-size:52px}.hero h1 span{font-size:.48em}.portrait-placeholder{top:39%}}
