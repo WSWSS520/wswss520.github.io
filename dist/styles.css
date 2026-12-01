@@ -87,12 +87,11 @@ body{background:var(--ink)}
 .company-hero>img{object-fit:cover}
 @media(max-width:600px){.landscape-work .project-visual{height:58vw;min-height:230px}}
 
-.company-work-block{margin:0 0 82px}.company-featured-card{display:grid;place-items:center;position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;border:1px solid rgba(255,216,61,.24);background:#080705;isolation:isolate}
-.company-cover-blur{position:absolute;inset:-6%;z-index:-1;background:url("./assets/company-home-poster.jpg") center/cover no-repeat;filter:blur(35px) saturate(.9);opacity:.42;transform:scale(1.08)}
-.company-featured-card>img{display:block;width:100%;height:100%;object-fit:contain;position:relative;z-index:1;transition:transform .7s,filter .7s}.company-featured-card:hover>img{transform:scale(1.012);filter:saturate(1.06)}
-.company-featured-card>b{position:absolute;z-index:2;right:24px;bottom:24px;padding:14px 17px;background:rgba(3,5,8,.82);border:1px solid rgba(255,216,61,.65);color:#ffd83d;font-size:13px;font-weight:500;backdrop-filter:blur(8px);transition:background .25s,color .25s}.company-featured-card:hover>b{background:#ffd83d;color:#100b03}
-.company-work-meta{display:flex;justify-content:space-between;padding:24px 2px 0}.company-work-meta span{font-size:12px;letter-spacing:.14em;color:#ffd83d}.company-work-meta h3{font:600 clamp(25px,2.6vw,40px)/1.35 var(--serif);margin:9px 0}.company-work-meta p{margin:0;color:var(--muted)}
-@media(max-width:600px){.company-work-block{margin-bottom:60px}.company-featured-card{aspect-ratio:4/3}.company-featured-card>b{right:12px;bottom:12px;padding:10px 12px;font-size:12px}.company-work-meta{padding-top:18px}.company-work-meta h3{font-size:25px}}
+.company-cover-card{margin:0 0 82px;border-color:rgba(255,216,61,.3);background:#080705;isolation:isolate}
+.company-cover-card .company-cover-blur{position:absolute;inset:-6%;z-index:0;background:url("./assets/company-home-poster.jpg") center/cover no-repeat;filter:blur(35px) saturate(.9);opacity:.48;transform:scale(1.08)}
+.company-cover-card>img{object-fit:contain;position:relative;z-index:1}
+.company-cover-card .company-cover-shade{z-index:2;background:linear-gradient(180deg,rgba(3,3,3,.02) 34%,rgba(3,3,3,.93) 100%)}
+.company-cover-card .company-cover-meta{z-index:3}.company-cover-card .company-cover-meta span{color:#ffd83d}.company-cover-card .company-cover-meta b{border-color:rgba(255,216,61,.7);color:#ffd83d}.company-cover-card:hover .company-cover-meta b{background:#ffd83d;color:#100b03}
 
 /* Creative toolkit */
 .toolkit{position:relative;overflow:hidden;background:#0f1411;border-top:1px solid var(--line)}
