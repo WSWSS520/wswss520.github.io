@@ -101,16 +101,12 @@ body{background:var(--ink)}
 .toolkit-heading h2{font:500 clamp(35px,4vw,64px)/1.35 var(--serif);margin:15px 0 0}
 .toolkit-heading h2 strong{font-weight:500;background:linear-gradient(90deg,#50f6ff,#b545ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .toolkit-heading>p{max-width:430px;margin:0;color:var(--muted);line-height:1.9}
-.tool-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.tool-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .tool-card{min-width:0;min-height:190px;padding:26px 16px 23px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;position:relative;overflow:hidden;background:rgba(255,255,255,.012);transition:background .25s,transform .25s}
 .tool-card:hover{background:rgba(255,255,255,.055);transform:translateY(-4px)}
-.tool-icon{position:absolute;left:16px;top:22px;width:52px;height:52px;display:grid;place-items:center;border-radius:14px;background:#202721;color:#d9ded7;box-shadow:inset 0 0 0 1px rgba(255,255,255,.13)}
-.tool-icon svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.tool-letter{font-size:24px;font-weight:700;letter-spacing:-.05em}
+.tool-icon{position:absolute;left:18px;top:22px;width:58px;height:58px;display:grid;place-items:center;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.13),0 8px 28px rgba(0,0,0,.18);overflow:hidden}
+.tool-icon img{display:block;width:100%;height:100%;padding:7px;object-fit:contain}
 .tool-card b{max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:14px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
-.tool-card small{display:block;margin-top:7px;color:#7f887f;font-size:12px;letter-spacing:.04em}
-.tool-chatgpt .tool-icon{background:#10a37f;color:#fff}.tool-doubao .tool-icon{background:linear-gradient(145deg,#465cff,#8c5cff);color:#fff}.tool-workbuddy .tool-icon{background:linear-gradient(145deg,#00c2ff,#2871ff);color:#fff}.tool-coze .tool-icon{background:#fff;color:#111}.tool-trae .tool-icon{background:linear-gradient(145deg,#742cff,#d83aff);color:#fff}.tool-ps .tool-icon{background:#001e36;color:#31a8ff}.tool-ai .tool-icon{background:#330000;color:#ff9a00}.tool-libtv .tool-icon{background:linear-gradient(145deg,#ff426f,#7b38ff);color:#fff}.tool-kimi .tool-icon{background:#fff;color:#111}
-.tool-icon.adobe{border-radius:4px;font-size:21px}
 @media(max-width:1200px){.tool-grid{grid-template-columns:repeat(5,1fr)}}
 @media(max-width:760px){.toolkit-heading{align-items:flex-start;flex-direction:column;margin-bottom:38px}.tool-grid{grid-template-columns:repeat(3,1fr)}.tool-card{min-height:165px}}
-@media(max-width:430px){.tool-grid{grid-template-columns:repeat(2,1fr)}.tool-card:last-child{grid-column:span 2}.tool-card{min-height:155px}}
+@media(max-width:430px){.tool-grid{grid-template-columns:repeat(2,1fr)}.tool-card{min-height:155px}}
