@@ -120,7 +120,14 @@
           <span class="year">CURATED · 2024—2026</span>
         </div>
 
-        <a class="featured-cover-card reveal" href="./camellia.html" aria-label="进入《茶花开了，该回家了》作品详情页">
+        <nav class="work-directory reveal" aria-label="作品类型目录">
+          <a href="#work-landscape-live">横屏真人</a>
+          <a href="#work-vertical-3d">竖版3D漫</a>
+          <a href="#work-vertical-overseas">竖版海外</a>
+          <a href="#work-landscape-overseas">横版海外</a>
+        </nav>
+
+        <a class="featured-cover-card reveal" id="work-landscape-live" href="./camellia.html" aria-label="进入《茶花开了，该回家了》作品详情页">
           <img src="./assets/camellia-homecoming-poster.jpg" alt="《茶花开了，该回家了》封面：茶山车站上，老人迎接归家的年轻人" />
           <div class="featured-cover-shade"></div>
           <div class="featured-cover-meta">
@@ -129,7 +136,7 @@
           </div>
         </a>
 
-        <a class="featured-cover-card company-cover-card reveal" href="./company-home.html" aria-label="进入《老板说公司是家，那我真住下了》作品详情页">
+        <a class="featured-cover-card company-cover-card reveal" id="work-vertical-3d" href="./company-home.html" aria-label="进入《老板说公司是家，那我真住下了》作品详情页">
           <span class="company-cover-blur" aria-hidden="true"></span>
           <img src="./assets/company-home-poster.jpg" alt="《老板说公司是家，那我真住下了》完整横版封面" />
           <div class="featured-cover-shade company-cover-shade"></div>
@@ -139,39 +146,26 @@
           </div>
         </a>
 
-        <div class="filter-row reveal" role="group" aria-label="作品筛选">
-          <button class="filter active" type="button" data-filter="all">全部</button>
-          <button class="filter" type="button" data-filter="film">影像</button>
-          <button class="filter" type="button" data-filter="brand">品牌</button>
-          <button class="filter" type="button" data-filter="ai">生成艺术</button>
-        </div>
+        <a class="featured-cover-card cinematic-cover-card dangerous-cover-card reveal" id="work-vertical-overseas" href="./dangerous-game.html" aria-label="进入《爱情是一场危险游戏》作品详情页">
+          <span class="cinematic-cover-blur" aria-hidden="true"></span>
+          <img src="./assets/dangerous-game-poster.png" alt="《爱情是一场危险游戏》封面：暖橙烛光与冷蓝泳池之间，两对恋人被欲望与秘密牵引" />
+          <div class="featured-cover-shade cinematic-cover-shade"></div>
+          <div class="featured-cover-meta cinematic-cover-meta">
+            <div><span>OVERSEAS URBAN THRILLER · 01:23</span><h3>爱情是一场危险游戏</h3><p>背叛 · 禁忌 · 阴谋 · 女性复仇</p></div>
+            <b>查看完整作品</b>
+          </div>
+        </a>
 
-        <div class="project-grid">
-          <article class="project-card reveal" data-category="brand film">
-            <button type="button" data-project="AI 商业短片" aria-label="查看项目：AI 商业短片">
-              <div class="project-art art-wander"><span class="planet"></span><span class="track"></span><span class="walker"></span></div>
-              <div class="project-overlay"><span>BRAND FILM · DIRECTION</span><b>待上传</b></div>
-            </button>
-            <div class="project-meta"><div><span>商业创作</span><h3>AI 商业短片</h3></div><time>SOON</time></div>
-          </article>
+        <a class="featured-cover-card cinematic-cover-card substitute-cover-card reveal" id="work-landscape-overseas" href="./substitute-lover.html" aria-label="进入《替补情人》作品详情页">
+          <span class="cinematic-cover-blur" aria-hidden="true"></span>
+          <img src="./assets/substitute-lover-poster.jpg" alt="《替补情人》封面：三名校园青年在冷暖交错的光线中紧密相拥" />
+          <div class="featured-cover-shade cinematic-cover-shade"></div>
+          <div class="featured-cover-meta cinematic-cover-meta">
+            <div><span>OVERSEAS CAMPUS DRAMA · 01:24</span><h3>替补情人</h3><p>三角恋 · 秘密恋情 · 情感悬疑</p></div>
+            <b>查看完整作品</b>
+          </div>
+        </a>
 
-          <article class="project-card reveal" data-category="ai">
-            <button type="button" data-project="生成艺术实验" aria-label="查看项目：生成艺术实验">
-              <div class="project-art art-sunset"><span class="portal"></span><span class="mountain"></span><span class="moon"></span></div>
-              <div class="project-overlay"><span>GENERATIVE ART · SERIES</span><b>待上传</b></div>
-            </button>
-            <div class="project-meta"><div><span>风格探索</span><h3>生成艺术实验</h3></div><time>SOON</time></div>
-          </article>
-
-          <article class="project-card reveal" data-category="brand">
-            <button type="button" data-project="AI 角色叙事" aria-label="查看项目：AI 角色叙事">
-              <div class="project-art art-still"><span class="glass"></span><span class="leaf"></span><span class="disc"></span></div>
-              <div class="project-overlay"><span>CHARACTER · NARRATIVE</span><b>待上传</b></div>
-            </button>
-            <div class="project-meta"><div><span>角色创作</span><h3>AI 角色叙事</h3></div><time>SOON</time></div>
-          </article>
-        </div>
-        <p class="demo-note">更多个人作品将陆续加入，以下区域为下一批项目预留。</p>
       </div>
     </section>
 
@@ -184,7 +178,7 @@
         <div class="service-list">
           <article class="service reveal"><span>GENERATIVE</span><h3>AIGC 生成</h3><p>风格开发、提示词设计、图像生成与高质量视觉输出。</p><i>Image / Prompt / Workflow</i></article>
           <article class="service reveal"><span>MOTION</span><h3>AI 动态影像</h3><p>从静态关键帧到动态视频，完成连续、统一的影像表达。</p><i>AI Film / Motion / Editing</i></article>
-          <article class="service reveal"><span>CREATIVE</span><h3>视觉创意</h3><p>围绕主题建立视觉概念、风格系统与完整内容方案。</p><i>Concept / Art Direction / Design</i></article>
+          <article class="service reveal"><span>FULL PROCESS</span><h3>全流程制作</h3><p>覆盖抽卡、素材筛选与成片剪辑，完成从生成到交付的完整制作流程。</p><i>抽卡 / 剪辑 / 成片交付</i></article>
         </div>
       </div>
     </section>
@@ -213,15 +207,6 @@
   </main>
 
   <footer><span>© 2026 王薇寒 WANG WEIHAN</span><span>SENIOR AIGC CREATOR · PERSONAL PORTFOLIO</span><a href="#top">回到顶部</a></footer>
-
-  <dialog class="project-dialog" data-dialog>
-    <button class="dialog-close" type="button" aria-label="关闭项目详情" data-close>关闭</button>
-    <p>SELECTED PROJECT</p>
-    <h2 data-dialog-title>项目名称</h2>
-    <div class="dialog-rule"></div>
-    <p class="dialog-copy">作品视频即将上传。这里将展示项目背景、生成流程、视觉方案、创作职责与完整成片。</p>
-    <span>AIGC 生成 · 视觉创意 · 动态影像</span>
-  </dialog>
 
   <script src="./script.js"></script>
 </body>

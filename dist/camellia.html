@@ -47,7 +47,10 @@
           <p>点击播放后观看高画质完整作品</p>
         </div>
         <div class="detail-player">
-          <video controls preload="metadata" poster="./assets/camellia-homecoming-poster.jpg" data-hls-src="./assets/camellia-hls/index.m3u8" aria-label="播放 AI 真人剧《茶花开了，该回家了》">你的浏览器暂不支持视频播放。</video>
+          <video controls preload="metadata" playsinline poster="./assets/camellia-homecoming-poster.jpg" aria-label="播放 AI 真人剧《茶花开了，该回家了》">
+            <source src="./assets/camellia-homecoming.mp4" type="video/mp4" />
+            你的浏览器暂不支持视频播放。
+          </video>
         </div>
       </div>
     </section>
@@ -66,7 +69,6 @@
   </main>
 
   <footer><span>© 2026 王薇寒 WANG WEIHAN</span><span>茶花开了，该回家了 · AI LIVE-ACTION DRAMA</span><a href="#project-main">回到顶部</a></footer>
-  <script src="./assets/hls.min.js"></script>
   <script src="./project.js"></script>
 </body>
 </html>

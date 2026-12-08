@@ -41,6 +41,7 @@ body{background:var(--ink)}
 .manifesto:before{border-color:rgba(80,246,255,.38);box-shadow:0 0 60px rgba(80,246,255,.08)}
 .manifesto:after{border-color:rgba(181,69,255,.28)}
 .contact{background:linear-gradient(118deg,#50f6ff 0%,#8b78ff 48%,#c246ff 100%);color:#02050a}
+.contact h2 strong{background:linear-gradient(90deg,#071724 0%,#241044 55%,#42064c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600;text-shadow:0 1px 0 rgba(255,255,255,.12)}
 .contact .section-tag{color:#11172a}.contact .solid-button{background:#02050a;color:#fff;box-shadow:0 0 30px rgba(3,5,8,.25)}
 .project-dialog{background:#060a10;border-color:rgba(80,246,255,.5);box-shadow:0 0 80px rgba(80,246,255,.12)}
 @media(max-width:600px){.hero h1{font-size:52px}.hero h1 span{font-size:.48em}.portrait-placeholder{top:39%}}
@@ -122,3 +123,45 @@ body{background:var(--ink)}
   .menu-button[aria-expanded="true"] span:first-child{transform:translateY(4px) rotate(45deg)}
   .menu-button[aria-expanded="true"] span:last-child{transform:translateY(-4px) rotate(-45deg)}
 }
+
+/* Overseas drama collection */
+.cinematic-cover-card{margin:0 0 82px;isolation:isolate;background:#08080b}
+.cinematic-cover-card .cinematic-cover-blur{position:absolute;inset:-7%;z-index:0;background-position:center;background-size:cover;background-repeat:no-repeat;filter:blur(34px) saturate(.95);opacity:.46;transform:scale(1.1)}
+.cinematic-cover-card>img{position:relative;z-index:1;object-fit:contain}
+.cinematic-cover-card .cinematic-cover-shade{z-index:2;background:linear-gradient(180deg,rgba(3,3,5,.02) 30%,rgba(3,3,6,.94) 100%)}
+.cinematic-cover-card .cinematic-cover-meta{z-index:3}
+.dangerous-cover-card{border-color:rgba(255,151,55,.35)}
+.dangerous-cover-card .cinematic-cover-blur{background-image:url("./assets/dangerous-game-poster.png")}
+.dangerous-cover-card .featured-cover-meta span{color:#ffbd69}.dangerous-cover-card .featured-cover-meta b{border-color:rgba(255,164,73,.75);color:#ffc178}.dangerous-cover-card:hover .featured-cover-meta b{background:#f3a04a;color:#1c0902}
+.substitute-cover-card{border-color:rgba(170,158,255,.34)}
+.substitute-cover-card .cinematic-cover-blur{background-image:url("./assets/substitute-lover-poster.jpg")}
+.substitute-cover-card .featured-cover-meta span{color:#c9c1ff}.substitute-cover-card .featured-cover-meta b{border-color:rgba(190,179,255,.72);color:#d8d2ff}.substitute-cover-card:hover .featured-cover-meta b{background:#c4baff;color:#100e22}
+
+.cinematic-detail-hero{isolation:isolate}
+.cinematic-detail-hero:before{content:"";position:absolute;inset:-5%;z-index:0;background-position:center;background-size:cover;filter:blur(30px) brightness(.55);transform:scale(1.09)}
+.cinematic-detail-hero>img{z-index:1;object-fit:contain}
+.cinematic-detail-hero .project-detail-shade{z-index:2}.cinematic-detail-hero .project-detail-title,.cinematic-detail-hero .project-detail-info{z-index:3}
+.dangerous-page{--drama-accent:#f2a04c}.dangerous-hero:before{background-image:url("./assets/dangerous-game-poster.png")}.dangerous-page .brand-mark{border-color:var(--drama-accent);color:var(--drama-accent);box-shadow:0 0 24px rgba(242,160,76,.25)}.dangerous-page .project-detail-title>p,.dangerous-page .section-tag,.dangerous-page .project-next p{color:var(--drama-accent)}.dangerous-page .solid-button{background:var(--drama-accent);color:#1d0c04}.dangerous-page .story-copy article{border-color:rgba(242,160,76,.28)}.dangerous-page .featured-tags span{border-color:rgba(242,160,76,.3);background:rgba(242,160,76,.05);color:#ffd7ac}
+.dangerous-hero .project-detail-shade{background:linear-gradient(90deg,rgba(12,5,3,.94) 0%,rgba(12,5,3,.48) 47%,rgba(2,6,13,.18)),linear-gradient(0deg,#030508 0%,transparent 35%)}
+.portrait-film-player{display:flex;justify-content:center;padding:24px;background:linear-gradient(135deg,#090504,#07101a)}.portrait-film-player video{width:auto;max-width:100%;height:min(84vh,940px);aspect-ratio:9/16;object-fit:contain}
+.dangerous-next{background:radial-gradient(circle at 46% 50%,rgba(242,160,76,.16),transparent 27%),radial-gradient(circle at 62% 50%,rgba(31,83,147,.15),transparent 40%),#030508}
+
+.substitute-page{--drama-accent:#b9aeff}.substitute-hero:before{background-image:url("./assets/substitute-lover-poster.jpg")}.substitute-page .brand-mark{border-color:var(--drama-accent);color:var(--drama-accent);box-shadow:0 0 24px rgba(185,174,255,.25)}.substitute-page .project-detail-title>p,.substitute-page .section-tag,.substitute-page .project-next p{color:var(--drama-accent)}.substitute-page .solid-button{background:var(--drama-accent);color:#100d20}.substitute-page .story-copy article{border-color:rgba(185,174,255,.28)}.substitute-page .featured-tags span{border-color:rgba(185,174,255,.3);background:rgba(185,174,255,.05);color:#e3deff}
+.substitute-hero .project-detail-shade{background:linear-gradient(90deg,rgba(7,7,17,.95) 0%,rgba(7,7,17,.52) 47%,rgba(28,17,17,.13)),linear-gradient(0deg,#030508 0%,transparent 35%)}
+.substitute-next{background:radial-gradient(circle at 46% 50%,rgba(185,174,255,.16),transparent 28%),radial-gradient(circle at 60% 50%,rgba(238,133,106,.13),transparent 40%),#030508}
+
+@media(max-width:600px){
+  .cinematic-cover-card{margin:0 0 60px}
+  .cinematic-cover-card .cinematic-cover-blur{opacity:.58}
+  .cinematic-detail-hero>img{top:74px;bottom:auto;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:center}
+  .cinematic-detail-hero .project-detail-title{bottom:19%}
+  .dangerous-hero .project-detail-shade,.substitute-hero .project-detail-shade{background:linear-gradient(0deg,#030508 0%,rgba(3,4,8,.86) 54%,rgba(3,4,8,.1) 84%)}
+  .portrait-film-player{padding:10px}.portrait-film-player video{width:100%;height:auto}
+}
+
+/* Work format directory */
+.work-directory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:46px 0 28px;border-top:1px solid rgba(80,246,255,.28);border-bottom:1px solid rgba(80,246,255,.28)}
+.work-directory a{min-height:78px;display:flex;align-items:center;justify-content:center;padding:16px 18px;border-right:1px solid rgba(80,246,255,.18);font:500 16px/1.4 var(--serif);letter-spacing:.12em;color:#d6dde2;background:rgba(255,255,255,.012);transition:color .25s,background .25s,box-shadow .25s}
+.work-directory a:last-child{border-right:0}.work-directory a:hover,.work-directory a:focus-visible{color:#50f6ff;background:rgba(80,246,255,.07);box-shadow:inset 0 -2px #50f6ff;outline:0}
+.featured-cover-card[id]{scroll-margin-top:96px}
+@media(max-width:600px){.work-directory{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:34px 0 20px;scrollbar-width:none}.work-directory::-webkit-scrollbar{display:none}.work-directory a{min-width:148px;min-height:66px;scroll-snap-align:start;font-size:15px}.work-directory a:last-child{border-right:1px solid rgba(80,246,255,.18)}}

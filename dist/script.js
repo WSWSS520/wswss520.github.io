@@ -1,10 +1,6 @@
 const header=document.querySelector('[data-header]');
 const menu=document.querySelector('[data-menu]');
 const nav=document.querySelector('nav');
-const filters=[...document.querySelectorAll('[data-filter]')];
-const cards=[...document.querySelectorAll('[data-category]')];
-const dialog=document.querySelector('[data-dialog]');
-const dialogTitle=document.querySelector('[data-dialog-title]');
 
 const hlsVideo=document.querySelector('[data-hls-src]');
 if(hlsVideo){
@@ -55,20 +51,6 @@ window.addEventListener('resize',()=>{
     document.body.classList.remove('menu-open');
   }
 });
-
-filters.forEach(button=>button.addEventListener('click',()=>{
-  filters.forEach(item=>item.classList.remove('active'));
-  button.classList.add('active');
-  const selected=button.dataset.filter;
-  cards.forEach(card=>{card.hidden=selected!=='all'&&!card.dataset.category.split(' ').includes(selected)});
-}));
-
-document.querySelectorAll('[data-project]').forEach(button=>button.addEventListener('click',()=>{
-  dialogTitle.textContent=button.dataset.project;
-  dialog.showModal();
-}));
-document.querySelector('[data-close]').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
 
 const observer=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
